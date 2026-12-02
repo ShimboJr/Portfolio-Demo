@@ -70,6 +70,16 @@
 
   const STUB_PROJECTS = [
     {
+      id: 'stub-sjrshort',
+      title: 'SJr Short',
+      description: 'Shorten links. Share anywhere. Turn unruly URLs into fast, trustworthy short links and crisp QR codes in seconds — backed by edge redirects and privacy-first safety checks.',
+      tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase PostgreSQL + Drizzle ORM', 'shadcn/ui', 'Upstash Redis', 'Auth.js v5 (Google OAuth)', 'GitHub Actions'],
+      github: 'https://github.com/ShimboJr/SJrShort',
+      live: 'https://sjrshort.vercel.app/',
+      image: './images/sjrshort.png',
+      dateAdded: '2026-12-02T23:28:00Z',
+    },
+      {
       id: 'stub-voltwatch',
       title: 'VoltWatch',
       description: 'Laptop battery monitoring and remote alert system for unattended Windows trading rigs.',
@@ -85,7 +95,7 @@
           description: 'The free, no-catch trading journal for serious traders. Log trades, review your edge, and improve — with deep analytics built in.',
           tech: ['CSS3', 'HTML5', 'BootStrap', 'React', 'Vite', 'REST API', 'JWT Authentication'],
           github: 'https://github.com/ShimboJr/Tradiary-Frontend',
-          live: 'https://tradairy.vercel.app/',
+          live: 'https://tradairy.xyz/',
           image: './images/tradiary.png',
           dateAdded: '2026-10-02T12:46:00Z',
       },
@@ -106,7 +116,7 @@
       tech: ['CSS', 'HTML5', 'BootStrap', 'JavaScript'],
       github: 'https://github.com/ShimboJr/Sjr-Music-API-UI',
       live: 'https://sjrmusic.vercel.app/',
-      image: './images/sjr-music.png',
+      image: './images/sjrmusic.png',
       dateAdded: '2026-08-08T20:18:00Z',
     },
     {
